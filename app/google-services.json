@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "631401150704",
+    "project_id": "takatracker-8c84a",
+    "storage_bucket": "takatracker-8c84a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631401150704:android:8b5a90685d48976b322a35",
+        "android_client_info": {
+          "package_name": "com.example.takatracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "631401150704-4sec00lctv3gmov9g232uldf6t0h3jeh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.takatracker",
+            "certificate_hash": "e389671f9996de20be8d42e6fe29570e2560d8a3"
+          }
+        },
+        {
+          "client_id": "631401150704-vpekkcrl8cp483ll88prt3lq1m4tu8ep.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDukgDobXdueBigXUGbr8ESoM1mWS01sc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "631401150704-vpekkcrl8cp483ll88prt3lq1m4tu8ep.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
