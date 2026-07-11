@@ -1,0 +1,1 @@
+TAKA TRACKER is a personal expense tracking Android application developed to help users efficiently manage their daily income and expenses. The app provides a clean, user-friendly interface for recording transactions, tracking budgets, and viewing financial summaries.
